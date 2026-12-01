@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-1",
-  "generatedAt": "2026-11-30T13:15:37",
+  "generatedAt": "2026-12-01T20:45:26",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -50687,42 +50687,35 @@
           "type": "LECT",
           "instructor": "UĞUR U. KOÇ",
           "day": "M",
-          "slot": 11,
+          "slot": 1,
           "room": "JF 101"
         },
         {
           "type": "LECT",
           "instructor": "UĞUR U. KOÇ",
           "day": "M",
-          "slot": 12,
+          "slot": 2,
           "room": "JF 101"
         },
         {
           "type": "LECT",
           "instructor": "UĞUR U. KOÇ",
-          "day": "M",
+          "day": "T",
+          "slot": 1,
+          "room": "EF 03"
+        },
+        {
+          "type": "LECT",
+          "instructor": "UĞUR U. KOÇ",
+          "day": "T",
           "slot": 13,
-          "room": "JF 101"
+          "room": "EF 03"
         },
         {
           "type": "LECT",
           "instructor": "UĞUR U. KOÇ",
           "day": "T",
           "slot": 4,
-          "room": "EF 03"
-        },
-        {
-          "type": "LECT",
-          "instructor": "UĞUR U. KOÇ",
-          "day": "T",
-          "slot": 5,
-          "room": "EF 03"
-        },
-        {
-          "type": "LECT",
-          "instructor": "UĞUR U. KOÇ",
-          "day": "T",
-          "slot": 6,
           "room": "EF 03"
         }
       ]
