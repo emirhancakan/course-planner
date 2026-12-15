@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       semester:
-        description: 'Semester to scrape, e.g. 2026/2027-1 (leave blank for the newest plus the current one)'
+        description: 'Semester to scrape, e.g. 2026/2027-1 (leave blank for the current term and everything newer)'
         required: false
         default: ""
 
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40   # up to two semesters, each with retry rounds
+    timeout-minutes: 60   # up to four semesters, each with retry rounds
 
     steps:
       - uses: actions/checkout@v4
@@ -39,8 +39,8 @@ jobs:
       - name: Scrape, check and commit
         id: update
         env:
-          # Blank for a scheduled run: the newest semester plus the newest one
-          # already published (see scraper/run_update.sh).
+          # Blank for a scheduled run: every semester from the one already
+          # published up to the registrar's newest (see scraper/run_update.sh).
           SEMESTER: ${{ inputs.semester }}
         run: |
           git config user.name "github-actions[bot]"

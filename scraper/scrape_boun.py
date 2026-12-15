@@ -62,11 +62,18 @@ SEMESTER_RE = re.compile(r"^\d{4}/\d{4}-\d$")
 # timetable or reported as a failure.
 EXIT_NO_TIMETABLE = 3
 
+# How many of the registrar's newest semesters a scheduled run refreshes.
+# Three covers every term that can still move - the one in progress, the next
+# one, and the summer school after it. Finished terms are left alone: their
+# days and hours never change again, and rescraping them only burns the job's
+# time budget.
+SCHEDULED_WINDOW = 3
+
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
-def get_latest_semester():
-    """Returns the newest semester code offered by the registrar, e.g. "2026/2027-1".
+def get_semester_options():
+    """Returns every semester code the registrar offers, newest first.
 
     The semester dropdown renders on a plain GET, newest option first. The page
     does carry a reCAPTCHA, but it only gates the POST that lists departments -
@@ -85,7 +92,14 @@ def get_latest_semester():
             "could not read the semester list from the schedule page - the page "
             "layout may have changed; pass a semester explicitly to work around it"
         )
-    return options[0]
+    # Don't trust the page's own ordering. The codes are fixed-width, so a
+    # plain reverse string sort puts the newest first.
+    return sorted(options, reverse=True)
+
+
+def get_latest_semester():
+    """Returns the newest semester code offered by the registrar, e.g. "2026/2027-1"."""
+    return get_semester_options()[0]
 
 
 def get_departments():
@@ -429,13 +443,27 @@ def published_with_timetable(semester):
 
 
 def scheduled_targets():
-    """Semesters a scheduled run refreshes: the registrar's newest, plus the
-    newest one already published. While the next term is listed without a
-    timetable, the current term must keep updating."""
-    targets = [get_latest_semester()]
-    semesters = read_manifest()
-    if semesters and semesters[0] not in targets:
-        targets.append(semesters[0])
+    """Semesters a scheduled run refreshes, newest first: the registrar's
+    newest SCHEDULED_WINDOW, plus the newest published one if it has already
+    aged out of that window.
+
+    This used to be "the newest semester, plus the newest one published", which
+    looked equivalent but collapsed to a single semester as soon as those were
+    the same semester. Once summer 2026/2027-3 was published it became both,
+    so autumn 2026/2027-1 silently stopped being refreshed - and spring
+    2026/2027-2, being neither the newest nor published, had never been in
+    scope at all, so its timetable could never have reached the site once the
+    registrar filled it in. A window over the whole live range avoids both
+    failures, and does not depend on what happens to be published yet.
+    """
+    targets = get_semester_options()[:SCHEDULED_WINDOW]
+
+    # Don't abandon the term the site is serving, however old it has got.
+    published = read_manifest()
+    if published:
+        newest_published = max(published)
+        if newest_published not in targets:
+            targets = sorted(targets + [newest_published], reverse=True)
     return targets
 
 

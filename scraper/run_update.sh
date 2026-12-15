@@ -2,9 +2,9 @@
 # Refreshes the course data and commits each semester that changed.
 #
 # With $SEMESTER set, refreshes just that semester. Otherwise refreshes what
-# `scrape_boun.py --targets` names: the registrar's newest semester and the
-# newest one already published, so the current term keeps updating while the
-# next one is listed without a timetable.
+# `scrape_boun.py --targets` names: every semester from the one already
+# published up to the registrar's newest, so the current term keeps updating
+# while the next ones are listed without a timetable.
 #
 # A semester with no timetable yet is skipped. A failed scrape or integrity
 # check publishes nothing for that semester, but the others still go out; the
