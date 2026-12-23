@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-3",
-  "generatedAt": "2026-12-22T09:57:37",
+  "generatedAt": "2026-12-23T09:43:57",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -202,7 +202,99 @@
       "name": "FUNDAMENTALS OF CHEMISTRY",
       "credit": 4,
       "ects": 6,
-      "meetings": []
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "T",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "JESMI ÇAVUŞOĞLU",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        }
+      ]
     },
     {
       "code": "CHEM106",
@@ -621,6 +713,59 @@
       ]
     },
     {
+      "code": "FLED224",
+      "section": "01",
+      "department": "FOREIGN LANGUAGE EDUCATION",
+      "departmentCode": "FLED",
+      "name": "SECOND LANGUAGE TEACHING METHODS",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "SUMRU AKCAN",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SUMRU AKCAN",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SUMRU AKCAN",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SUMRU AKCAN",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SUMRU AKCAN",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SUMRU AKCAN",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
       "code": "HIST49S",
       "section": "01",
       "department": "HISTORY",
@@ -985,6 +1130,573 @@
       "meetings": []
     },
     {
+      "code": "MATH101",
+      "section": "01",
+      "department": "MATHEMATICS",
+      "departmentCode": "MATH",
+      "name": "CALCULUS I",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "M",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "MATH101",
+      "section": "02",
+      "department": "MATHEMATICS",
+      "departmentCode": "MATH",
+      "name": "CALCULUS I",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "M",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OLCAY COŞKUN",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "MATH102",
+      "section": "01",
+      "department": "MATHEMATICS",
+      "departmentCode": "MATH",
+      "name": "CALCULUS II",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 10,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 10,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "MATH102",
+      "section": "02",
+      "department": "MATHEMATICS",
+      "departmentCode": "MATH",
+      "name": "CALCULUS II",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 10,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "Th",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "Th",
+          "slot": 10,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "MATH352",
+      "section": "01",
+      "department": "MATHEMATICS",
+      "departmentCode": "MATH",
+      "name": "PARTIAL DIFFERENTIAL EQUATIONS",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "M",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "F",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATİH ECEVİT",
+          "day": "F",
+          "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED240",
+      "section": "01",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "SCIENCE,TECHNOLOGY AND SOCIETY",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED240",
+      "section": "02",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "SCIENCE,TECHNOLOGY AND SOCIETY",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "M",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "M",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZDEN ŞENGÜL",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
       "code": "SCED282",
       "section": "01",
       "department": "MATHEMATICS AND SCIENCE EDUCATION",
@@ -1033,6 +1745,218 @@
           "instructor": "DEVRİM GÜVEN",
           "day": "Th",
           "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED330",
+      "section": "01",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "TEACHING THINKING",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "KEMAL AKOĞLU",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "KEMAL AKOĞLU",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "KEMAL AKOĞLU",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "KEMAL AKOĞLU",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "KEMAL AKOĞLU",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "KEMAL AKOĞLU",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED370",
+      "section": "01",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "MEASUREMENT AND ASSESSMENT IN MATHEMATICS AND SCIENCE EDUCATION",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "FATMA ASLAN TUTAK",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATMA ASLAN TUTAK",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATMA ASLAN TUTAK",
+          "day": "T",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATMA ASLAN TUTAK",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATMA ASLAN TUTAK",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "FATMA ASLAN TUTAK",
+          "day": "Th",
+          "slot": 9,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED371",
+      "section": "01",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "TEACHING METHODS IN MATHEMATICS",
+      "credit": 3,
+      "ects": 8,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "MUHAMMET ARICAN",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUHAMMET ARICAN",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUHAMMET ARICAN",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUHAMMET ARICAN",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUHAMMET ARICAN",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUHAMMET ARICAN",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED48T",
+      "section": "01",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "SP.TP.ETHICS IN SCIENCE EDUCATION",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "OSMAN AKŞİT",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN AKŞİT",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN AKŞİT",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN AKŞİT",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN AKŞİT",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN AKŞİT",
+          "day": "W",
+          "slot": 4,
           "room": ""
         }
       ]
@@ -1523,6 +2447,1185 @@
           "type": "LECT",
           "instructor": "STAFF STAFF",
           "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS102",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS II",
+      "credit": 4,
+      "ects": 8,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "F",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "F",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS102",
+      "section": "02",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS II",
+      "credit": 4,
+      "ects": 8,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "F",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ÖZHAN ÖZATAY",
+          "day": "F",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS201",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS III",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS201",
+      "section": "02",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS III",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "HAKAN  ERKOL",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS201",
+      "section": "03",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS III",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS201",
+      "section": "04",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS III",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS201",
+      "section": "05",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS III",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS202",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS IV",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS202",
+      "section": "02",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "PHYSICS IV",
+      "credit": 4,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "İBRAHİM SEMİZ",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS221",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "THERMAL PROPERTIES OF MATTER",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS301",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "CLASSICAL MECHANICS I",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS302",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "CLASSICAL MECHANICS II",
+      "credit": 3,
+      "ects": 3,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "OSMAN TEOMAN TURGUT",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PHYS325",
+      "section": "01",
+      "department": "PHYSICS",
+      "departmentCode": "PHYS",
+      "name": "MATHEMATICAL METHODS OF PHYSICS I",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
           "slot": 2,
           "room": ""
         },
@@ -2596,6 +4699,73 @@
       ]
     },
     {
+      "code": "LAT 111",
+      "section": "01",
+      "department": "SCHOOL OF FOREIGN LANGUAGES",
+      "departmentCode": "YADYOK",
+      "name": "ELEMENTARY LATIN I",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "T",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "SERDAR CİHAN GÜLEÇ",
+          "day": "Th",
+          "slot": 9,
+          "room": ""
+        }
+      ]
+    },
+    {
       "code": "RUS 101",
       "section": "01",
       "department": "SCHOOL OF FOREIGN LANGUAGES",
@@ -2876,6 +5046,165 @@
           "instructor": "NATALIA DEMİRKAPILI",
           "day": "Th",
           "slot": 5,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 373",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "ISSUES IN SOCIOLOGICAL THEORY",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 452",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "SEMINAR ON SOCIAL MOVEMENTS",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 478",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "SOCIAL MEMORY",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 8,
           "room": ""
         }
       ]
@@ -3612,6 +5941,59 @@
           "instructor": "FATMA BÜYÜKKARCI YILMAZ",
           "day": "Th",
           "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PRED321",
+      "section": "01",
+      "department": "UNDERGRADUATE PROGRAM IN PRESCHOOL EDUCATION",
+      "departmentCode": "PRSO",
+      "name": "CHILDREN'S LITERATURE",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "Th",
+          "slot": 6,
           "room": ""
         }
       ]
