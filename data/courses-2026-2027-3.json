@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-3",
-  "generatedAt": "2026-12-23T09:43:57",
+  "generatedAt": "2026-12-24T09:59:46",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -438,6 +438,168 @@
         {
           "type": "LECT",
           "instructor": "HÜSEYİN OKTAY ALTUN",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "EC  101",
+      "section": "01",
+      "department": "ECONOMICS",
+      "departmentCode": "EC",
+      "name": "PRINCIPLES OF MICROECONOMICS",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "T",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "W",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "Th",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "EC  101",
+      "section": "02",
+      "department": "ECONOMICS",
+      "departmentCode": "EC",
+      "name": "PRINCIPLES OF MICROECONOMICS",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "M",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "GÜZİN GÜLSÜN AKIN",
           "day": "Th",
           "slot": 4,
           "room": ""
@@ -5994,6 +6156,73 @@
           "instructor": "MİNE GÖL GÜVEN",
           "day": "Th",
           "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "PRED380",
+      "section": "01",
+      "department": "UNDERGRADUATE PROGRAM IN PRESCHOOL EDUCATION",
+      "departmentCode": "PRSO",
+      "name": "UNDERSTANDİNG&GUIDING CHILDREN'S BEHAVIOR",
+      "credit": 3,
+      "ects": 4,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "T",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "W",
+          "slot": 9,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MİNE GÖL GÜVEN",
+          "day": "Th",
+          "slot": 8,
           "room": ""
         }
       ]
