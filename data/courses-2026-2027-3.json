@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-3",
-  "generatedAt": "2026-12-24T09:59:46",
+  "generatedAt": "2026-12-25T10:03:12",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -5367,6 +5367,218 @@
           "instructor": "STAFF STAFF",
           "day": "W",
           "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 48A",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "SPECIAL TOPICS ANTROPOLOGY OF FUTURE, POSSIBILITY AND HOPE",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 48B",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "SPECIAL TOPICS PUBLIC OPINION RESEARCH",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 48C",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "SPECIAL TOPICS MUSIC SOCIETY AND POLITICS",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "Th",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SOC 48D",
+      "section": "01",
+      "department": "SOCIOLOGY",
+      "departmentCode": "SOC",
+      "name": "SPECIAL TOPICS FEMINIST POLITICAL GEOGRAPHY",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 4,
           "room": ""
         }
       ]
