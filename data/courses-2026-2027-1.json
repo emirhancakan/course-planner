@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-1",
-  "generatedAt": "2026-12-04T04:05:43",
+  "generatedAt": "2026-12-26T09:40:19",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -12040,21 +12040,21 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "ZEYNEP BERNA ERDİLLER YATMAZ",
+          "instructor": "MELTEM EMEN PARLATAN",
           "day": "Th",
           "slot": 5,
           "room": "ET B407"
         },
         {
           "type": "LECT",
-          "instructor": "ZEYNEP BERNA ERDİLLER YATMAZ",
+          "instructor": "MELTEM EMEN PARLATAN",
           "day": "Th",
           "slot": 6,
           "room": "ET B407"
         },
         {
           "type": "LECT",
-          "instructor": "ZEYNEP BERNA ERDİLLER YATMAZ",
+          "instructor": "MELTEM EMEN PARLATAN",
           "day": "Th",
           "slot": 7,
           "room": "ET B407"
@@ -19260,7 +19260,7 @@
       "section": "01",
       "department": "FILM AND MEDIA STUDIES",
       "departmentCode": "FILM",
-      "name": "SPECIAL TOPICS: ECOCINEMA",
+      "name": "SPECIAL TOPICS IN FILM STUDIES: ECOCINEMA",
       "credit": 3,
       "ects": 6,
       "meetings": [
@@ -19420,7 +19420,7 @@
       "section": "01",
       "department": "FOREIGN LANGUAGE EDUCATION",
       "departmentCode": "FLED",
-      "name": "DEVELOPMENT COMMUNICATIVE COMPETENCE IN ENGLISH",
+      "name": "DEVELOPING COMMUNICATIVE COMPETENCE IN ENGLISH",
       "credit": 3,
       "ects": 8,
       "meetings": [
